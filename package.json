@@ -5,12 +5,13 @@
   "description": "Free Instagram data tools and guides - the marketing site for the Instagram Scraper API",
   "type": "module",
   "scripts": {
-    "catalog": "node scripts/fetch-catalog.mjs",
-    "dev": "vite",
-    "build": "npm run catalog && vite-ssg build",
+    "dev": "node init && vite",
+    "build": "node init && vite-ssg build",
     "preview": "vite preview --port 5173"
   },
   "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "vue": "^3.5.42",
     "vue-router": "^4.5.1"
   },
